@@ -1,10 +1,13 @@
-- 👋 Hi, I’m @Arifimran1
-- 👀 I’m interested in New Technologies
-- 🌱 I’m currently learning Laravel and React js a best way
-- 💞️ I’m looking to collaborate on Laravel
-- 📫 How to reach me, mail me is lime[dot]diamond77[at]gmail.com
+# Hi, I'm Imran Arif
 
-<!---
-Arifimran1/Arifimran1 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Senior Software Engineer at Softanis in Dhaka, Bangladesh. I build Zoho CRM solutions, Laravel applications and API integrations.
+
+**What I work with:** Zoho CRM, Deluge, PHP, Laravel, REST APIs, JavaScript, and AI-assisted development with Claude
+
+**Featured project:** [Last Circle 3D](https://github.com/Arifimran1/last-circle-3d), a multiplayer battle royale game that runs in the browser. [Play it here](https://last-circle-3d-one.vercel.app/)
+
+**Research:** "Generalized Vertex Cover using Chemical Reaction Optimization", published in Applied Intelligence (Springer)
+
+My client work is under NDA, so the projects here are personal ones.
+
+[LinkedIn](https://www.linkedin.com/in/arifimran1/)
